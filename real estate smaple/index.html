@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Estate Luxury Homes</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <div class="logo">US Estate</div>
+
+  <nav class="nav-links" id="navLinks">
+    <span class="close-btn" id="closeMenu">&times;</span>
+    <a href="#properties">Properties</a>
+    <a href="#">Map</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+  </nav>
+
+  <div class="nav-actions">
+    <div class="menu-btn" id="menuBtn">☰</div>
+  </div>
+</header>
+
+<!-- HERO SLIDER -->
+<section class="hero">
+  <div class="slides">
+    <div class="slide active" style="background-image:url('https://images.unsplash.com/photo-1502672260266-1c1ef2d93688');"></div>
+    <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c');"></div>
+    <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1568605114967-8130f3a36994');"></div>
+  </div>
+
+  <div class="hero-content">
+    <span class="badge">Find Your Perfect Home</span>
+    <h1>Exclusive Luxury Homes</h1>
+    <p>Discover architectural masterpieces designed for exceptional living</p>
+    <div class="hero-buttons">
+      <a href="#properties"><button class="primary-btn">Explore Properties</button></a>
+      <a href="#contact"><button class="secondary-btn">Contact an Agent</button></a>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- PROPERTIES SECTION -->
+<section class="properties" id="properties">
+  <h2>Featured Properties</h2>
+
+  <!-- SEARCH -->
+<section class="search-section">
+  <div class="search-box">
+    <i class="fa-solid fa-magnifying-glass search-icon"></i>
+    <input type="text" id="searchInput" placeholder="Search by name or location...">
+  </div>
+</section>
+
+
+
+  <div class="property-grid">
+
+    <!-- CARD 1 -->
+    <div class="property-card" data-location="malibu, ca">
+      <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6" alt="">
+      <div class="card-body">
+        <h3>Modern Luxury Villa</h3>
+        <p class="location"><i class="fa-solid fa-location-dot"></i> Malibu, CA</p>
+        <div class="card-icons">
+          <span><i class="fa-solid fa-bed"></i> 5 Beds</span>
+          <span><i class="fa-solid fa-bath"></i> 4.5 Baths</span>
+          <span><i class="fa-solid fa-ruler-combined"></i> 4200 sqft</span>
+        </div>
+        <span class="price"><i class="fa-solid fa-dollar-sign"></i> 4,500,000</span>
+      </div>
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="property-card" data-location="new york, ny">
+      <img src="https://images.unsplash.com/photo-1572120360610-d971b9d7767c" alt="">
+      <div class="card-body">
+        <h3>Luxury Penthouse</h3>
+        <p class="location"><i class="fa-solid fa-location-dot"></i> New York, NY</p>
+        <div class="card-icons">
+          <span><i class="fa-solid fa-bed"></i> 4 Beds</span>
+          <span><i class="fa-solid fa-bath"></i> 3 Baths</span>
+          <span><i class="fa-solid fa-ruler-combined"></i> 3100 sqft</span>
+        </div>
+        <span class="price"><i class="fa-solid fa-dollar-sign"></i> 3,200,000</span>
+      </div>
+    </div>
+
+    <!-- CARD 3 -->
+    <div class="property-card" data-location="austin, tx">
+      <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c" alt="">
+      <div class="card-body">
+        <h3>Family Estate</h3>
+        <p class="location"><i class="fa-solid fa-location-dot"></i> Austin, TX</p>
+        <div class="card-icons">
+          <span><i class="fa-solid fa-bed"></i> 6 Beds</span>
+          <span><i class="fa-solid fa-bath"></i> 5 Baths</span>
+          <span><i class="fa-solid fa-ruler-combined"></i> 4800 sqft</span>
+        </div>
+        <span class="price"><i class="fa-solid fa-dollar-sign"></i> 2,750,000</span>
+      </div>
+    </div>
+
+    <!-- CARD 4 -->
+    <div class="property-card" data-location="napa valley, ca">
+      <img src="https://images.unsplash.com/photo-1605276374104-dee2a0ed3cd6" alt="">
+      <div class="card-body">
+        <h3>Tuscan Style Villa</h3>
+        <p class="location"><i class="fa-solid fa-location-dot"></i> Napa Valley, CA</p>
+        <div class="card-icons">
+          <span><i class="fa-solid fa-bed"></i> 5 Beds</span>
+          <span><i class="fa-solid fa-bath"></i> 4 Baths</span>
+          <span><i class="fa-solid fa-ruler-combined"></i> 3900 sqft</span>
+        </div>
+        <span class="price"><i class="fa-solid fa-dollar-sign"></i> 5,900,000</span>
+      </div>
+    </div>
+
+    <!-- CARD 5 -->
+    <div class="property-card" data-location="miami, fl">
+      <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811" alt="">
+      <div class="card-body">
+        <h3>Beachfront Mansion</h3>
+        <p class="location"><i class="fa-solid fa-location-dot"></i> Miami, FL</p>
+        <div class="card-icons">
+          <span><i class="fa-solid fa-bed"></i> 7 Beds</span>
+          <span><i class="fa-solid fa-bath"></i> 6 Baths</span>
+          <span><i class="fa-solid fa-ruler-combined"></i> 5600 sqft</span>
+        </div>
+        <span class="price"><i class="fa-solid fa-dollar-sign"></i> 8,400,000</span>
+      </div>
+    </div>
+
+    <!-- CARD 6 -->
+    <div class="property-card" data-location="seatatle, wa">
+      <img src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914" alt="">
+      <div class="card-body">
+        <h3>Modern City Home</h3>
+        <p class="location"><i class="fa-solid fa-location-dot"></i> Seattle, WA</p>
+        <div class="card-icons">
+          <span><i class="fa-solid fa-bed"></i> 3 Beds</span>
+          <span><i class="fa-solid fa-bath"></i> 2 Baths</span>
+          <span><i class="fa-solid fa-ruler-combined"></i> 2400 sqft</span>
+        </div>
+        <span class="price"><i class="fa-solid fa-dollar-sign"></i> 1,850,000</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ENQUIRY SECTION -->
+<section class="enquiry-section" id="contact">
+  <h2>Make an Enquiry</h2>
+  <p>Interested in a property? Send us a message.</p>
+
+  <form id="enquiryForm" class="enquiry-form">
+    <input type="text" id="name" placeholder="Your Name" required>
+    <input type="email" id="email" placeholder="Your Email" required>
+    <input type="tel" id="phone" placeholder="Your Phone Number" required>
+    <textarea id="message" placeholder="Your Message" required></textarea>
+
+    <button type="submit">Submit Enquiry</button>
+  </form>
+
+  <p id="successMsg" class="success-msg">
+    We will contact you soon
+  </p>
+</section>
+
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-grid">
+
+    <div>
+      <h3>Estate</h3>
+      <p>Discover exceptional properties tailored to your lifestyle.</p>
+    </div>
+
+    <div>
+      <h4>Quick Links</h4>
+      <a href="#">Find Properties</a>
+      <a href="#">Interactive Map</a>
+      <a href="#">About Us</a>
+      <a href="#">Real Estate News</a>
+    </div>
+
+    <div>
+      <h4>Services</h4>
+      <a href="#">Buying Guidance</a>
+      <a href="#">Selling Property</a>
+      <a href="#">Investment</a>
+      <a href="#">Mortgage Services</a>
+    </div>
+
+    <div>
+      <h4>Contact Us</h4>
+      <p>123 Estate Avenue, CA 94103</p>
+      <p>(555) 123-4567</p>
+      <p>contact@estateluxury.com</p>
+    </div>
+
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
